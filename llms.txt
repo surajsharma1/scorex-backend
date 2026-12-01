@@ -1,0 +1,20 @@
+# ScoreX
+
+> ScoreX is a free cricket overlay and live scoring app made for cricket clubs, academies and tournament organizers across India. It lets you create broadcast-style overlays for OBS, score matches in real time, manage tournaments and track player stats in one place.
+
+## Pages
+
+- [Home](https://scorex-live.vercel.app/)
+- [Live](https://scorex-live.vercel.app/live)
+- [Tournaments](https://scorex-live.vercel.app/tournaments)
+- [Studio](https://scorex-live.vercel.app/studio)
+- [Leaderboard](https://scorex-live.vercel.app/leaderboard)
+- [Terms](https://scorex-live.vercel.app/terms)
+- [Privacy](https://scorex-live.vercel.app/privacy)
+
+## Contact
+
+- Website: https://scorex-live.vercel.app
+- Phone: +91 8878721890
+- Email: scorex.live.1@gmail.com
+- Address: 67,sawariya nagar chota bangarda road indore, Indore
